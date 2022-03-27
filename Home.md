@@ -47,4 +47,4 @@ Jahnavi Pinnamaneni: Embedded Firmware Engineer (japi8358@colorado.edu) \
 Deekshith Reddy Patil: Embedded Firmware Engineer (papa3506@colorado.edu)
 
 # Schedule Page
- 
+ https://github.com/cu-ecen-aeld/final-project-Jahnavi-pinnamaneni/wiki/Schedule-Page
