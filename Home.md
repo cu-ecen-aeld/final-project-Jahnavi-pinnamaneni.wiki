@@ -38,12 +38,13 @@ There are no additional open source project dependencies beyond Buildroot.
 This project does not leverage any concepts from other courses. 
 
 # Source Code Organization
-
+Buildroot Implementation and socket program for PC will be hosted in this repository https://github.com/cu-ecen-aeld/final-project-DeekshithPatil \
+Driver Implementation and socket program for Raspberry Pi will be hosted in this repository https://github.com/cu-ecen-aeld/final-project-Jahnavi-pinnamaneni
 
 # Group Overview
 ## Team project members:
-Jahnavi Pinnamaneni: Firmware Engineer (Driver Developer)
-Deekshith Reddy Patil: Firmware Engineer (Embedded Linux and Network Development Engineer)
+Jahnavi Pinnamaneni: Embedded Firmware Engineer (japi8358@colorado.edu) \
+Deekshith Reddy Patil: Embedded Firmware Engineer (papa3506@colorado.edu)
 
 # Schedule Page
  
