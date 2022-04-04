@@ -1,10 +1,10 @@
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Deekshith              | [Setup Buildroot Repository](https://github.com/cu-ecen-aeld/final-project-DeekshithPatil/issues/1) |
-| Sprint 1     | :heavy_plus_sign:       | Jahnavi              | [GPIO Linux Kernel Device Driver](https://github.com/cu-ecen-aeld/final-project-Jahnavi-pinnamaneni/issues/1) |
-| Sprint 2     | :x:                | Deekshith             | [Socket Program on PC](https://github.com/cu-ecen-aeld/final-project-DeekshithPatil/issues/2) |
-| Sprint 2     | :x:       | Jahnavi              | [GPIO Linux Kernel Device Driver](https://github.com/cu-ecen-aeld/final-project-Jahnavi-pinnamaneni/issues/1) |
+| Sprint 1     | :heavy_check_mark:  | Deekshith              | [Setup Buildroot Repository](https://github.com/cu-ecen-aeld/final-project-DeekshithPatil/issues/1) |
+| Sprint 1     | :heavy_check_mark:       | Jahnavi              | [GPIO Linux Kernel Device Driver](https://github.com/cu-ecen-aeld/final-project-Jahnavi-pinnamaneni/issues/1) |
+| Sprint 2     | :heavy_plus_sign:               | Deekshith             | [Socket Program on PC](https://github.com/cu-ecen-aeld/final-project-DeekshithPatil/issues/2) |
+| Sprint 2     | :heavy_plus_sign:       | Jahnavi              | [GPIO Linux Kernel Device Driver](https://github.com/cu-ecen-aeld/final-project-Jahnavi-pinnamaneni/issues/1) |
 | Sprint 3     | :x:      | Deekshith             | [Socket Programming on Raspberry Pi and Testing system functionality ](https://github.com/cu-ecen-aeld/final-project-DeekshithPatil/issues/3) |
 | Sprint 3     | :x:       | Jahnavi            | [Socket Programming on Raspberry Pi and Testing system fucntionality ](https://github.com/cu-ecen-aeld/final-project-Jahnavi-pinnamaneni/issues/2) |
 
