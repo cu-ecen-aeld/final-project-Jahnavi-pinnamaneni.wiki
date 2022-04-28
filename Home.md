@@ -48,3 +48,9 @@ Deekshith Reddy Patil: Embedded Firmware Engineer (papa3506@colorado.edu)
 
 # Schedule Page
  https://github.com/cu-ecen-aeld/final-project-Jahnavi-pinnamaneni/wiki/Schedule-Page
+
+# Jahnavi Pinnamanneni's Final Project Video
+https://github.com/cu-ecen-aeld/final-project-Jahnavi-pinnamaneni/wiki/Jahnavi-Pinnamaneni's-Final-Project-Video
+
+#Jahnavi Pinnamaneni's Extra Credit Work
+https://github.com/Jahnavi-pinnamaneni/AESD-Device_Driver
